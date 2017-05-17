@@ -4,3 +4,5 @@
 4. click ok.
 
 - - -
+
+It will check your number every 5min, if there is new router of your express, I will send an email to you.
